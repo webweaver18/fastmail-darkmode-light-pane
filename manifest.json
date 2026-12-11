@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Fastmail Light Message Pane",
+  "version": "1.0.0",
+  "description": "Keeps the email message body light while the rest of Fastmail uses dark mode.",
+  "content_scripts": [
+    {
+      "matches": ["https://app.fastmail.com/*"],
+      "css": ["light-message.css"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
