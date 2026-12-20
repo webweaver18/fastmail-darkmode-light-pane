@@ -1,10 +1,22 @@
 # Fastmail Light Message Pane
 
+I personally use the web interface for Fastmail and as much as
+I love dark mode, reading some messages with a dark pane in the 
+message body wasn't much fun. This is a Chrome plugin I put 
+together with help from Claude Code that simply overrides the
+message pane to a light background.
+
 Keeps the email body light while Fastmail is in dark mode.
 Fastmail is a great email provider, and their web interface is 
 slick and easy, but when dark mode is turned on, email content
 panes are locked to dark background, making some emails hard
 to read. This plugin keeps reading panes with a light background.
+
+## Compatibility
+Since this is a side project for my own use, this has only been
+tested in Brave (Chromium based browser) v. 1.101.67, but since
+it's simply a style override, should work fine on any browser
+that supports Chrome plugins.
 
 ## Install
 1. Open `chrome://extensions` and turn on **Developer mode**.
@@ -25,7 +37,6 @@ to be made to the style sheet.
 Written with help by Claude Code.
 
 ## LICENSE
-MIT LICENSE
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the “Software”),
 to deal in the Software without restriction, including without limitation the
