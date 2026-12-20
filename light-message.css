@@ -1,0 +1,62 @@
+/*
+ * Fastmail Light Message Pane
+ *
+ * Fastmail's dark theme sets <html class="t-dark"> and swaps its CSS
+ * custom properties (--ui-page-color-bg becomes #1b1e20, and so on).
+ * The message body (.v-Message-body) paints itself with those variables,
+ * so it goes dark too. Here we put the light-theme values back, but only
+ * inside the message body and the attachment/blob viewers. The rest of
+ * the UI stays dark.
+ */
+
+:root.t-dark .v-Message-body,
+:root.t-dark .v-Blob-html,
+:root.t-dark .v-Blob-email > .v-Message,
+:root.t-dark .v-Blob-text > .u-article {
+color-scheme: light;
+
+  /* Light-theme page colours, copied from Fastmail's :root.t-light */
+  --ui-page-color-bg: #fff;
+  --ui-page-color-bg-fade0: hsla(0, 0%, 100%, 0);
+  --ui-page-color-bg-fade20: hsla(0, 0%, 100%, .2);
+  --ui-page-color-bg-fade40: hsla(0, 0%, 100%, .4);
+  --ui-page-color-bg-fade60: hsla(0, 0%, 100%, .6);
+  --ui-page-color-bg-fade80: hsla(0, 0%, 100%, .8);
+  --ui-page-color-bg-fade90: hsla(0, 0%, 100%, .9);
+  --ui-page-color-bg-fade100: #fff;
+  --ui-page-color-bg-backdrop: #f4f5f5;
+  --ui-page-color-bg-backdrop-fade0: hsla(180, 5%, 96%, 0);
+  --ui-page-color-bg-hover: #f4f5f5;
+  --ui-page-color-bg-active: #eaebec;
+  --ui-page-color-bg-focused: #e9ebee;
+  --ui-page-color-border: #c1c5c8;
+  --ui-page-color-border-medium: #d6d8da;
+  --ui-page-color-border-subtle: #e9ebee;
+  --ui-page-color-fg: #1b1e20;
+  --ui-page-color-fg-subtle: #5b646c;
+  --ui-page-color-fg-vsubtle: #848b91;
+  --ui-page-color-fg-action: #176bad;
+  --ui-page-color-fg-inverse: #f4f5f5;
+  --ui-card-color-border: #eaebec;
+
+  /* Quoted-reply colours (nested blockquotes) */
+  --ui-quote-color-fg-1: #2b497d;
+  --ui-quote-color-bg-1: #e8ecf2;
+  --ui-quote-color-fg-2: #1d3e0f;
+  --ui-quote-color-bg-2: #e4f1df;
+  --ui-quote-color-fg-3: #5c0a0a;
+  --ui-quote-color-bg-3: #f7d4d4;
+  --ui-quote-color-fg-4: #472215;
+  --ui-quote-color-bg-4: #dbbeb3;
+  --ui-quote-color-fg-5: #335f61;
+  --ui-quote-color-bg-5: #e0e6e6;
+
+  /* !important beats the narrow layout's ".v-Message-body{background:none}" */
+  background-color: #fff !important;
+  color: #1b1e20 !important;
+}
+
+/* Rounded corners to make things look better */
+:root.t-dark .v-Message-body {
+  border-radius: 8px;
+}
