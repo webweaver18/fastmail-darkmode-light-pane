@@ -4,7 +4,7 @@ Keeps the email body light while Fastmail is in dark mode.
 Fastmail is a great email provider, and their web interface is 
 slick and easy, but when dark mode is turned on, email content
 panes are locked to dark background, making some emails hard
-to read. This plugin
+to read. This plugin keeps reading panes with a light background.
 
 ## Install
 1. Open `chrome://extensions` and turn on **Developer mode**.
@@ -25,6 +25,7 @@ to be made to the style sheet.
 Written with help by Claude Code.
 
 ## LICENSE
+MIT LICENSE
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the “Software”),
 to deal in the Software without restriction, including without limitation the
